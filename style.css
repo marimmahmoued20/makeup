@@ -1,0 +1,233 @@
+ body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    background-color: #fff5fb; /* خلفية هادئة */
+    color: #444;
+}
+
+header {
+    background-color: #ff8fc3; /* وردي فاتح لطيف */
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffe6f0; /* خلفية وردية لطيفة */
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #ff5fa2; /* لون بارز وجذاب */
+}
+
+.hero p {
+    font-size: 20px;
+    color: #333;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+.category {
+    background-color: #fff0f5;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(255, 100, 180, 0.2);
+    font-size: 18px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.category:hover {
+    transform: scale(1.05);
+    background-color: #ffd6eb;
+}
+
+footer {
+    text-align: center;
+    background-color: #ff8fc3;
+    padding: 10px;
+    color: white;
+    margin-top: 40px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    text-align: center;
+}
+
+.product {
+    background-color: #fff0f5;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(255, 100, 180, 0.2);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    background-color: #ffd6eb;
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 5px;
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.buy-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #ff5fa2;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #ff2d85;
+}
+
+.body-products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+
+.body-card {
+    display: flex;
+    align-items: center;
+    background-color: #fff0f5;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(255, 100, 180, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.body-card:hover {
+    transform: scale(1.02);
+}
+
+.body-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+.body-info {
+    padding: 20px;
+    flex: 1;
+}
+
+.body-info h3 {
+    margin-top: 0;
+    color: #ff5fa2;
+}
+
+.body-info p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* خلفية ملكية */
+.perfume-page {
+    background-color: #fff5fb;
+    color: #ff5fa2;
+}
+
+.hero-perfume {
+    background: linear-gradient(135deg, #ffe6f0, #ffb6d3);
+    color: #ff5fa2;
+}
+
+.perfume-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.perfume-card {
+    background-color:#ffb6d3;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.perfume-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.5);
+}
+
+.perfume-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+.buy-button-perfume {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #ffe6f0;
+    color: #ff5fa2;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.buy-button-perfume:hover {
+    background-color: #ff2d85;
+}
